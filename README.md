@@ -19,6 +19,9 @@ A cross-mapping of 60 ISO/IEC 27001:2022 Annex A controls to the Kenya Data Prot
 ### [Vulnbank Penetration Test](./vulnbank-pentest)
 A web application penetration test against a mobile lending and payments platform, identifying two critical access control vulnerabilities and one medium information disclosure finding. Completed as part of a group assessment.
 
+### [Web Log Analysis (Deloitte Job Simulation)](./deloitte-log-analysis)
+An analysis of a web activity log from Deloitte's Cyber job simulation on Forage (December 2026), tracing hourly automated API calls to one internal account. This is a job simulation, not a certification.
+
 ### [AI Governance & Risk Writing](./ai-governance-writing)
 Published articles on translating cyber risk into financial terms and on AI governance policy gaps in organizations.
 
