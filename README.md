@@ -1,6 +1,6 @@
 # GRC Portfolio — Benard Emmanuel Kariuki
 
-Risk and Operations Analyst with 3+ years of experience in physical security, risk intelligence, and compliance documentation, now building toward GRC and IT audit roles. Currently completing cybersecurity studies at Africahackon Academy (Cohort 5).
+Risk and Operations Analyst with 3+ years of experience in physical security, risk intelligence, and compliance documentation, now building toward GRC and IT audit roles. Completed Africahackon Academy GRC and Cybersecurity (Cohort 5) in October 2026.
 
 This repository collects practical GRC artifacts: risk quantification models, a hands-on penetration test, and published writing on cyber risk and AI governance.
 
